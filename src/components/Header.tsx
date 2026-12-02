@@ -8,7 +8,7 @@ import { Menu, X, MessageCircle } from "lucide-react";
 const navItems = [
   { label: "Inicio", href: "#inicio" },
   { label: "Área Jurídica", href: "#area-juridica" },
-  { label: "La Dra.", href: "#la-dra" },
+  { label: "La Profesional", href: "#la-dra" },
   { label: "Ubicación", href: "#ubicacion" },
   { label: "Contacto", href: "#contacto" },
 ];
